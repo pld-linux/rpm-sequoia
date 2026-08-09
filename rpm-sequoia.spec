@@ -5,7 +5,7 @@ Summary(pl.UTF-8):	Backend OpenPGP dla rpm-a wykorzystujący Sequoia PGP
 Name:		rpm-sequoia
 Version:	1.9.0
 Release:	2
-License:	GPL v2+
+License:	LGPL v2+
 Group:		Libraries
 Source0:	https://github.com/rpm-software-management/rpm-sequoia/archive/v%{version}/%{name}-%{version}.tar.gz
 # Source0-md5:	f3fdda80dad5b6907775c64fec988c04
@@ -91,7 +91,7 @@ rm -rf $RPM_BUILD_ROOT
 %files
 %defattr(644,root,root,755)
 %doc README.md
-%attr(755,root,root) /%{_lib}/%{soname}
+/%{_lib}/%{soname}
 
 %files devel
 %defattr(644,root,root,755)
