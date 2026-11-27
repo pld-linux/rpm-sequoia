@@ -1,16 +1,16 @@
-%define		crates_ver	1.9.0
+%define		crates_ver	1.10.3
 
 Summary:	An OpenPGP backend for rpm using Sequoia PGP
 Summary(pl.UTF-8):	Backend OpenPGP dla rpm-a wykorzystujący Sequoia PGP
 Name:		rpm-sequoia
-Version:	1.9.0
-Release:	2
+Version:	1.10.3
+Release:	1
 License:	LGPL v2+
 Group:		Libraries
 Source0:	https://github.com/rpm-software-management/rpm-sequoia/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	f3fdda80dad5b6907775c64fec988c04
+# Source0-md5:	d1fce4a3b6b76729599c8c12db0b0420
 Source1:	%{name}-crates-%{crates_ver}.tar.xz
-# Source1-md5:	9f60280809bdeb74d71740449b469f16
+# Source1-md5:	25f2116aa81edb5c5bf98fa217421ac7
 URL:		https://github.com/rpm-software-management/rpm-sequoia
 BuildRequires:	cargo
 BuildRequires:	openssl-devel
